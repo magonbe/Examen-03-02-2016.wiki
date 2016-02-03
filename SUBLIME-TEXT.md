@@ -1,3 +1,7 @@
+Es un editor de texto pensado para escribir código en la mayoría de lenguajes de programación y formatos documentales de texto, utilizados en la actualidad.
+
+Permite escribir todo tipo de documentos de código en formato de texto y es capaz de colorear el código, ayudarnos a la escritura, corregir mientras escribimos, usar abreviaturas...
+
 Sublime Text es un editor de textos que nos facilita el trabajo a la hora de programar o editar códigos.
 
 Distintos deitores de textos:
