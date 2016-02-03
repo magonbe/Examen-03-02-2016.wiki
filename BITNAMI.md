@@ -1,0 +1,3 @@
+Es un instalador de aplicaciones web gratuito, su objetivo es facilitar la instalación y configuración de gran cantidad de aplicaciones web, además instala todos los elementos que requiere el funcionamiento de la aplicación.
+
+BitNami crea paquetes, que contienen todo lo necesario (programas, scripts, bases de datos, dependencias de librerías resueltas,...) para la instalación de la aplicación, con total independencia del software que tengamos instalado y sin interferir en él.
